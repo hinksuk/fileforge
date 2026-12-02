@@ -2,6 +2,8 @@
 
 A fast, keyboard-friendly dual-pane file manager for Windows and Linux. It looks and behaves like Windows 11 Explorer, with the power tools Explorer leaves out.
 
+![FileForge with photo thumbnails on the left, Documents on the right and the terminal panel underneath](docs/screenshots/main.png)
+
 ## Download
 
 Get the latest version from the **[Releases page](https://github.com/hinksuk/fileforge/releases/latest)**:
@@ -44,6 +46,8 @@ Every update is signed. FileForge checks each download against a key built into 
 - How full each drive is, shown in the folder tree, and a warning before a copy that won't fit
 - A Windows 11 look with Windows' own icons, or other themes
 
+<p align="center"><img src="docs/screenshots/light-jump.png" alt="The Windows 11 light theme with the Ctrl+G list of frequent folders open" width="85%"></p>
+
 **Working with files**
 - Explorer's own right-click menu and Explorer-style shortcuts
 - Find as you type: start typing in any folder to highlight matching names and jump between them
@@ -57,6 +61,17 @@ Every update is signed. FileForge checks each download against a key built into 
 - Browse and restore the Recycle Bin
 - Batch rename with stacked rules: insert, remove, numbering, find & replace (including regex), case and extension. Names can come from photo and music details such as date taken, camera, artist and title. Live preview, saved presets and undo.
 - A job queue, folder sync and a duplicate finder
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/conflict.png" alt="The Replace or skip dialog comparing two versions of a file"><br><sub>Every file that already exists is shown side by side before anything is overwritten.</sub></td>
+<td width="50%"><img src="docs/screenshots/batch-rename.png" alt="Batch rename with a live preview of the new names"><br><sub>Batch rename with a live preview of every new name.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/transfer.png" alt="The transfer window with a live speed graph"><br><sub>The transfer window, with a live speed graph.</sub></td>
+<td width="50%"><img src="docs/screenshots/quick-filters.png" alt="The quick filter menu listing kinds of file"><br><sub>Quick filters: just the pictures, videos or documents, a size or a date.</sub></td>
+</tr>
+</table>
 
 **Viewing**
 - A preview pane for images, video, audio, PDF, text and code
