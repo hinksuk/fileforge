@@ -1,6 +1,6 @@
 # FileForge
 
-A fast, keyboard-friendly dual-pane file manager for Windows. It looks and behaves like Windows 11 Explorer, with the power tools Explorer leaves out.
+A fast, keyboard-friendly dual-pane file manager for Windows and Linux. It looks and behaves like Windows 11 Explorer, with the power tools Explorer leaves out.
 
 ## Download
 
@@ -10,11 +10,17 @@ Get the latest version from the **[Releases page](https://github.com/hinksuk/fil
 | --- | --- |
 | `FileForge-Setup.exe` | The installer. Recommended for most people. |
 | `FileForge-Portable.zip` | The portable version: no installation, and nothing is written to your user profile. |
+| `FileForge_x.y.z_amd64.AppImage` | Linux: runs on most distributions without installing. |
+| `FileForge_x.y.z_amd64.deb` | Linux: for Debian, Ubuntu, Mint and similar. |
+| `FileForge-x.y.z-1.x86_64.rpm` | Linux: for Fedora, openSUSE and similar. |
 
-Requires Windows 10 or 11 (64-bit).
+Requires Windows 10 or 11 (64-bit), or 64-bit Linux.
 
 ### Installing
 Run `FileForge-Setup.exe`. FileForge isn't code-signed yet, so Windows may show **"Windows protected your PC"**. Click **More info → Run anyway**.
+
+### Linux
+Install the `.deb` or `.rpm` with your package manager, or make the AppImage executable (`chmod +x`) and run it. All three update themselves the same way as on Windows.
 
 ### Portable version
 Unzip `FileForge-Portable.zip` anywhere, such as a USB stick, and run `FileForge.exe`. Settings, bookmarks and thumbnails are kept in a `FileForge Data` folder next to it. Delete `portable.txt` if you'd rather it used your normal Windows profile.
@@ -32,13 +38,20 @@ Every update is signed. FileForge checks each download against a key built into 
 - Details view, plus icon and thumbnail views in several sizes
 - Resizable, reorderable columns: dates created, modified and accessed, attributes, dimensions, date taken, camera, length, artist and album
 - Command palette (**Ctrl+Shift+P**): run any command or jump to any folder by typing
+- Jump to a folder you use often (**Ctrl+G**): ranked by how often and how recently you go there
+- Workspaces: save both panes' tabs and the layout under a name and switch between them from the status bar
+- Folders update by themselves when files are added, changed or removed by other programs
+- How full each drive is, shown in the folder tree, and a warning before a copy that won't fit
 - A Windows 11 look with Windows' own icons, or other themes
 
 **Working with files**
 - Explorer's own right-click menu and Explorer-style shortcuts
 - Find as you type: start typing in any folder to highlight matching names and jump between them
+- Quick filters: show only pictures, videos, music, documents or archives, a size range or a date range
+- Name searches match words in any order and ignore accents, so "2024 beach" finds "Beach trip 2024"
 - Drag-to-select, and a selection bar showing count and total size
-- A "file already exists" prompt before copying: replace, skip, keep both or rename, one file at a time or for all of them
+- A "file already exists" prompt before copying: replace, skip, keep both or rename, one file at a time or for all of them. Replaced files can go to the Recycle Bin so a replace can be undone.
+- Retry: when some files fail to copy (a drive went to sleep, a file was in use), try just those again
 - Optional copy verification, which reads every copied file back and compares it
 - Undo (**Ctrl+Z**) for copy, move, delete and rename
 - Browse and restore the Recycle Bin
@@ -61,6 +74,7 @@ Every update is signed. FileForge checks each download against a key built into 
 - Copy progress on the taskbar button, and a pop-out jobs window that can stay on top
 - A tray icon: right-click it to jump straight to any of your favourites, and optionally keep FileForge running there when the window is closed
 - Can be set as the default file manager, so folders you open elsewhere open in FileForge
+- A built-in terminal panel (**Ctrl+`**) under the panes that follows the folder you're in: PowerShell, Command Prompt, WSL or Git Bash
 - Open PowerShell, Command Prompt or Windows Terminal in the current folder
 - A scripting engine and built-in tools: image conversion, checksums and secure delete
 
@@ -75,6 +89,8 @@ Every update is signed. FileForge checks each download against a key built into 
 | Ctrl+Shift+N | New folder |
 | Alt+P | Preview pane |
 | Ctrl+Shift+P | Command palette |
+| Ctrl+G | Jump to a frequent folder |
+| Ctrl+` | Terminal panel |
 | Ctrl+Shift+L | Filter the current folder |
 | Ctrl+F | Find files |
 | Tab | Switch pane |
@@ -82,4 +98,4 @@ Every update is signed. FileForge checks each download against a key built into 
 **Help → Keyboard shortcuts** lists the rest.
 
 ## Privacy
-FileForge has no accounts, no tracking and no analytics. The only thing it contacts by itself is this GitHub page, once a day, to look for updates, and you can turn that off. Your settings, bookmarks and sign-ins stay on your PC.
+FileForge has no accounts, no tracking and no analytics. The only thing it contacts by itself is this GitHub page, once a day, to look for updates, and you can turn that off. Your settings, bookmarks, workspaces, the list of folders you visit (for Ctrl+G) and sign-ins stay on your PC.
