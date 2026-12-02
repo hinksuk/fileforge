@@ -1,4 +1,8 @@
-# FileForge
+<p align="center">
+  <img src="docs/logo.png" alt="FileForge logo" width="128" height="128">
+</p>
+
+<h1 align="center">FileForge</h1>
 
 A fast, keyboard-friendly dual-pane file manager for Windows and Linux. It looks and behaves like Windows 11 Explorer, with the power tools Explorer leaves out.
 
@@ -114,3 +118,6 @@ Every update is signed. FileForge checks each download against a key built into 
 
 ## Privacy
 FileForge has no accounts, no tracking and no analytics. The only thing it contacts by itself is this GitHub page, once a day, to look for updates, and you can turn that off. Your settings, bookmarks, workspaces, the list of folders you visit (for Ctrl+G) and sign-ins stay on your PC.
+
+## Made with Claude
+FileForge was designed and built with [Claude](https://claude.ai), Anthropic's AI assistant, working with me as the developer. Claude wrote most of the code (the Rust back end and the React interface), tested features as they were built, and helped write this page. I decided what FileForge should do, tried every release on my own PC, and chose what went in.
